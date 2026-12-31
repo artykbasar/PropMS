@@ -1,28 +1,5 @@
-// @import 'frappe/public/scss/common/quill';
-@import 'frappe/public/scss/website/variables';
-@import '~cropperjs/dist/cropper.min';
-@import "frappe/public/scss/common/mixins";
-@import "frappe/public/scss/common/icons";
-@import "frappe/public/scss/common/alert";
-@import "frappe/public/scss/common/flex";
-@import "frappe/public/scss/common/buttons";
-@import "frappe/public/scss/common/modal";
-@import "frappe/public/scss/common/css_variables.scss";
-@import "frappe/public/scss/common/indicator";
-@import "frappe/public/scss/common/controls";
-@import "frappe/public/scss/common/awesomeplete";
-@import 'frappe/public/scss/website/base';
-@import 'frappe/public/scss/website/multilevel_dropdown';
-@import 'frappe/public/scss/website/website_image';
-@import 'frappe/public/scss/website/website_avatar';
-@import 'frappe/public/scss/website/web_form';
-@import 'frappe/public/scss/website/page_builder';
-@import 'frappe/public/scss/website/markdown';
-@import 'frappe/public/scss/website/sidebar';
-@import 'frappe/public/scss/website/portal';
-@import 'frappe/public/scss/website/doc';
-@import 'frappe/public/scss/website/error-state';
-
+// Follow Frappe's website entry point instead of importing Desk internals.
+@import "frappe/public/scss/website.bundle.scss";
 
 .ql-editor.read-mode {
     padding: 0;
